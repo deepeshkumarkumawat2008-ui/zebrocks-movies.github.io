@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬 Zebrocks Movies - Free Movies</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{background:linear-gradient(135deg,#0f0f23,#1a1a2e,#16213e);color:#fff;font-family:system-ui,min-height:100vh}
+        .header{padding:2rem;text-align:center;background:rgba(0,0,0,.5);backdrop-filter:blur(10px)}
+        .header h1{font-size:clamp(1.8em,5vw,3em);margin-bottom:.5rem}
+        .movies{max-width:1200px;margin:2rem auto;padding:1rem;display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+        .movie-card{background:rgba(255,255,255,.08);border-radius:1rem;padding:2rem;text-align:center;backdrop-filter:blur(20px);transition:all .3s;border:1px solid rgba(255,255,255,.1)}
+        .movie-card:hover{transform:translateY(-.5rem);background:rgba(255,255,255,.15)}
+        .movie-icon{width:100%;height:12rem;background:linear-gradient(45deg,#ff6b6b,#4ecdc4);border-radius:1rem;margin-bottom:1rem;display:flex;align-items:center;justify-content:center;font-size:2rem}
+        .movie-title{font-size:1.5rem;margin-bottom:.5rem}
+        .play-btn{background:linear-gradient(45deg,#ff4757,#ff6b9d);color:#fff;border:none;padding:1rem 2rem;border-radius:50px;font-size:1.1rem;cursor:pointer;width:100%;font-weight:600;transition:all .3s}
+        .play-btn:hover{transform:scale(1.05);box-shadow:0 10px 25px rgba(255,71,87,.4)}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>🎥 Zebrocks Movies</h1>
+        <p>Free HD Movies | No Registration | Instant Play</p>
+    </header>
+    
+    <main class="movies">
+        <article class="movie-card">
+            <div class="movie-icon">💥</div>
+            <h2 class="movie-title">Fast & Furious</h2>
+            <button class="play-btn" onclick="play('Fast Furious')">▶ Play Now</button>
+        </article>
+        <article class="movie-card">
+            <div class="movie-icon">😂</div>
+            <h2 class="movie-title">Golmaal</h2>
+            <button class="play-btn" onclick="play('Golmaal')">▶ Play Now</button>
+        </article>
+        <article class="movie-card">
+            <div class="movie-icon">🧟</div>
+            <h2 class="movie-title">World War Z</h2>
+            <button class="play-btn" onclick="play('World War Z')">▶ Play Now</button>
+        </article>
+        <article class="movie-card">
+            <div class="movie-icon">💕</div>
+            <h2 class="movie-title">Yeh Jawaani</h2>
+            <button class="play-btn" onclick="play('Yeh Jawaani')">▶ Play Now</button>
+        </article>
+    </main>
+
+    <script>
+        function play(movie){alert(`🎬 ${movie} loading...\n\nPro tip: YouTube embed add kar!`)}
+    </script>
+</body>
+</html>
